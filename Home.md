@@ -1,1 +1,3 @@
-Welcome to the ARCAdaptor wiki!
+# Welcome to the ARCAdaptor wiki!
+
+[Открыть](Главная)
