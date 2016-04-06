@@ -16,7 +16,7 @@ ARCAdaptor вполне может быть "превращен" в полноц
 
 Перемычка Slow SCK (***) устанавливается между контактом X1-9 и землей. На оригинальной схеме она замыкает PC2 с землей. Она необходима при работе с новыми микросхемами (во многих случаях контроллер не определится без нее).
 
-Также, можно установить 2 сигнальных светодиода (**) на контакты X1-5 и X1-7 (PC0,PC1), согласно [оригинальной схеме][1]. Сами светодиоды подключаются [так][7].
+Также, можно установить 2 сигнальных светодиода (**) на контакты X1-5 и X1-7 (PC0,PC1), согласно [оригинальной схеме][1]. Сами светодиоды подключаются [так](Arduino LED).
 
 Устройство готово к использованию после установки прошивки и снятия перемычки "режим программирования".
 
@@ -36,7 +36,6 @@ ARCAdaptor вполне может быть "превращен" в полноц
 [4]: https://github.com/znoxx/ARCAdaptor/tree/master/projects/ARCAdaptor_USBasp/replacement
 [5]: https://github.com/znoxx/ARCAdaptor/tree/master/projects/ARCAdaptor_USBasp/firmware-arcadaptor
 [6]: https://raw.githubusercontent.com/znoxx/ARCAdaptor/master/docs/wikiimages/USBasp.png
-[7]: index.php?page=Arduino+LED
 [8]: https://raw.githubusercontent.com/znoxx/ARCAdaptor/master/docs/wikiimages/USBasp-screenshot.jpg
 [9]: http://adapto.rs/arc/doc/#h.2zdidp3oim7s
 [10]: https://raw.githubusercontent.com/znoxx/ARCAdaptor/master/docs/wikiimages/USBasp-photo.jpg
