@@ -1,6 +1,6 @@
 # Welcome to the ARCAdaptor wiki!
 
-[![ARCAdaptor](http://adapto.rs/arc/site/data/uploads/images/img_3946_600.jpg)](Главная)
+[![ARCAdaptor](https://raw.githubusercontent.com/znoxx/ARCAdaptor/master/docs/wikiimages/mainpage.jpg)](Главная)
 
 [Перейти](Главная)
 
