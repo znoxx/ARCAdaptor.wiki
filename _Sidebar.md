@@ -9,7 +9,7 @@
      * [Используем BASCOM-AVR для разработки](Используем BASCOM-AVR для разработки)
    * [Arduino](Arduino)
      * [Соответствие контактов ARCAdaptor и Arduino](ARCAdaptor и Arduino)
-     * [Библиотека для работы с V-USB](Библиотека для работы с V-USB)
+     * [Библиотека для работы с V-USB](V-USB для Arduino)
      * [Arduino LED](Arduino LED)
      * [Отладка скетчей](Отладка скетчей)
    * [Часто Задаваемые Вопросы](FAQ)
