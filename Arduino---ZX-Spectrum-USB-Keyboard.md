@@ -247,4 +247,4 @@ ARCAdaptor обладает нужным количеством контакто
 [6]: https://github.com/znoxx/ARCAdaptor/tree/master/arduino/libs/ARCAdaptor-VUSB
 [7]: https://github.com/znoxx/ARCAdaptor/tree/master/arduino/libs/ARCAdaptor
 [8]: https://github.com/znoxx/ARCAdaptor/tree/master/projects/ARCAdaptor_Arduino/ARCAdaptorZX
-[9]: (Библиотека для работы с V-USB
+[9]: (Библиотека для работы с V-USB)
