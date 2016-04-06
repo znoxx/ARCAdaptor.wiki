@@ -6,7 +6,7 @@
       * [ATmega8 и ATmega8A](ATmega8 и ATmega8A)
    * [Инструментарий](Инструментарий)
      * [Скрипты для Windows](Скрипты для Windows)
-     * [Используем BASCOM-AVR для разработки](Скрипты для Windows)
+     * [Используем BASCOM-AVR для разработки](Используем BASCOM-AVR для разработки)
    * [Arduino](Arduino)
      * [Соответствие контактов ARCAdaptor и Arduino](Соответствие контактов ARCAdaptor и Arduino)
      * [Библиотека для работы с V-USB](Библиотека для работы с V-USB)
