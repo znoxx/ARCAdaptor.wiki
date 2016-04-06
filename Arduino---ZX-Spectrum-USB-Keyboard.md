@@ -237,7 +237,7 @@ ARCAdaptor обладает нужным количеством контакто
 
 Исходный код полностью доступен на [GitHub][8].
 
-Необходимо отметить, что библиотека [V-USB для Arduino][9], точнее её "клавиатурный" раздел был изменен - в него был добавлен метод sendBuffer, который посылает не "нажатие" кнопки, а пересылает весь буфер. Это нужно для правильной обработки клавиатуры - имеющийся метод sendKey был не пригоден, ибо сразу за нажатием посылал "отжатие" кнопки, что, фактически, блокировало игровой функционал.
+Необходимо отметить, что библиотека [V-USB для Arduino](Библиотека для работы с V-USB), точнее её "клавиатурный" раздел был изменен - в него был добавлен метод sendBuffer, который посылает не "нажатие" кнопки, а пересылает весь буфер. Это нужно для правильной обработки клавиатуры - имеющийся метод sendKey был не пригоден, ибо сразу за нажатием посылал "отжатие" кнопки, что, фактически, блокировало игровой функционал.
 
 [1]: https://raw.githubusercontent.com/znoxx/ARCAdaptor/master/docs/wikiimages/arcadaptorZX.jpg
 [2]: https://code.google.com/p/unrealspeccyp/
@@ -247,4 +247,3 @@ ARCAdaptor обладает нужным количеством контакто
 [6]: https://github.com/znoxx/ARCAdaptor/tree/master/arduino/libs/ARCAdaptor-VUSB
 [7]: https://github.com/znoxx/ARCAdaptor/tree/master/arduino/libs/ARCAdaptor
 [8]: https://github.com/znoxx/ARCAdaptor/tree/master/projects/ARCAdaptor_Arduino/ARCAdaptorZX
-[9]: (Библиотека для работы с V-USB)
