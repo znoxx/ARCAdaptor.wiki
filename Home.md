@@ -1,5 +1,6 @@
 # Welcome to the ARCAdaptor wiki!
 
-[Открыть](Главная)
+[![ARCAdaptor](http://adapto.rs/arc/site/data/uploads/images/img_3946_600.jpg)](Главная)
 
-Внимание, данные в стадии переноса. Как перенесем, уберем эту надпись =)
+[Перейти](Главная)
+
