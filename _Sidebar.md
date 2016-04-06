@@ -8,7 +8,7 @@
      * [Скрипты для Windows](Скрипты для Windows)
      * [Используем BASCOM-AVR для разработки](Используем BASCOM-AVR для разработки)
    * [Arduino](Arduino)
-     * [Соответствие контактов ARCAdaptor и Arduino](Соответствие контактов ARCAdaptor и Arduino)
+     * [Соответствие контактов ARCAdaptor и Arduino](ARCAdaptor и Arduino)
      * [Библиотека для работы с V-USB](Библиотека для работы с V-USB)
      * [Arduino LED](Arduino LED)
      * [Отладка скетчей](Отладка скетчей)
