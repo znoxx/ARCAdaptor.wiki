@@ -7,6 +7,7 @@
    * [Инструментарий](Инструментарий)
      * [Скрипты для Windows](Скрипты для Windows)
      * [Используем BASCOM-AVR для разработки](Используем BASCOM-AVR для разработки)
+     * [Прошивка в Windows 10](Прошивка в Windows 10)
    * [Arduino](Arduino)
      * [Соответствие контактов ARCAdaptor и Arduino](ARCAdaptor и Arduino)
      * [Библиотека для работы с V-USB](V-USB для Arduino)
