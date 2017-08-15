@@ -5,7 +5,7 @@
       * [ARCAdaptor и Arduino](ARCAdaptor-%D0%B8-Arduino)
       * [ATmega8 и ATmega8A](ATmega8-%D0%B8-ATmega8A)
    * [Инструментарий](Инструментарий)
-     * [Скрипты для Windows](Скрипты для Windows)
+     * [Скрипты для Windows](%D0%A1%D0%BA%D1%80%D0%B8%D0%BF%D1%82%D1%8B%20%D0%B4%D0%BB%D1%8F%20Windows)
      * [Используем BASCOM-AVR для разработки](Используем BASCOM-AVR для разработки)
      * [Прошивка в Windows 10](Прошивка в Windows 10)
    * [Arduino](Arduino)
