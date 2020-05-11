@@ -5,6 +5,8 @@
 * Они есть на оконечном устройстве
 * Используется конвертер уровней, на котором они уже есть (а как правило, на дешевых массовых моделях они присутствуют).
 
+![i2c](https://github.com/znoxx/ARCAdaptor/raw/master/docs/wikiimages/i2c.png)
+
 Вообще, хороший туториал можно почитать [тут](https://circuitdigest.com/microcontroller-projects/arduino-i2c-tutorial-communication-between-two-arduino).
 
 Несмотря на то, что I2C присутствует в большинстве одноплатных компьютеров, использование описанного USB-I2C адаптера является хорошим решением.
